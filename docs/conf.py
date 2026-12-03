@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 # SPDX-FileCopyrightText: 2026 ale5000
-# SPDX-License-Identifier: LGPL-3.0-or-later
+# SPDX-License-Identifier: CC0-1.0
 
 """
 Configuration file for the Sphinx documentation builder.
@@ -247,7 +247,7 @@ def setup(app):
 # Project information
 project = "Google sync add-on"
 author = "ale5000"
-project_copyright = "2016-2019, 2021-{0} ale5000".format(
+project_copyright = "2016-2019, 2021-{0} ale5000 | CC BY-SA 4.0".format(
     datetime.datetime.now(_UTC).strftime("%Y"),
 )
 release = get_version()
@@ -271,7 +271,12 @@ language = "en"
 rst_epilog = "\n.. |release| replace:: v{0}\n".format(release)
 
 # Options for source files
-exclude_patterns = ["CONTRIBUTORS.md"]
+exclude_patterns = [
+    "translations",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTORS.md",
+    "SECURITY.md",
+]
 master_doc = "index"
 source_suffix = {".rst": "restructuredtext", ".md": "markdown"}
 
