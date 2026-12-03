@@ -7,14 +7,14 @@
 Google sync add-on
 ##################
 
-.. class:: center
+.. list-table::
+   :align: center
 
-**English**
+   *  -  **English**
 
-----
-
-:Author:
-   `ale5000 <https://github.com/ale5000-git>`_
+.. image:: https://img.shields.io/badge/Author-ale5000-blue?style=flat&logo=github&cacheSeconds=21600
+   :alt: Author: ale5000
+   :target: https://github.com/ale5000-git
 
 .. image:: https://app.readthedocs.org/projects/google-sync-addon/badge/?version=latest&style=flat
    :alt: Documentation status
