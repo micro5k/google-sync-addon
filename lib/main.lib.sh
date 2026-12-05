@@ -1545,6 +1545,36 @@ shellhelp()
   fi
 }
 
+# Print tracked files that have no custom .gitattributes rules
+git_no_attrs()
+{
+  local _miss="" _prev="" _file="" _attr="" _val=""
+
+  git ls-files -z -- "$@" | git check-attr --stdin -z --all | {
+    # shellcheck disable=SC2016 # Support for "read -d" was added in POSIX.1-2024
+    while IFS='' read -r -d '' _file && IFS='' read -r -d '' _attr && IFS='' read -r -d '' _val; do
+      if test "${_file}" = "${_prev}"; then
+        _miss=""
+      else
+        test -z "${_miss}" || printf '%s\n' "${_prev}"
+        _prev="${_file}"
+        _miss=""
+        test "text:auto" != "${_attr}:${_val}" || _miss=1
+      fi
+    done
+
+    test -z "${_miss}" || printf '%s\n' "${_prev}"
+  }
+}
+
+regenerate_all_permission_xmls()
+{
+  set -- "${MAIN_DIR:?}/zip-content" || return 1
+  test ! -d "${MAIN_DIR}/cache/build" || set -- "$@" "${MAIN_DIR}/cache/build" || return 1
+  find "$@" -type f -name '*.apk' | LC_ALL=C sort | "${MAIN_DIR}/tools/generate-perm-xml.sh" --use-placeholders -
+  return "$?"
+}
+
 init_cmdline()
 {
   unset PROMPT_COMMAND PS1 A5K_SAVED_TITLE
