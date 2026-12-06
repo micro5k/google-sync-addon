@@ -1,11 +1,11 @@
+..
+   SPDX-FileCopyrightText: 2016 ale5000 <https://github.com/ale5000-git>
+   SPDX-License-Identifier: CC-BY-SA-4.0
+   SPDX-FileType: DOCUMENTATION
+
 ############
 Instructions
 ############
-
-..
-   SPDX-FileCopyrightText: 2016 ale5000
-   SPDX-License-Identifier: CC-BY-SA-4.0
-   SPDX-FileType: DOCUMENTATION
 
 You can `build it yourself <./BUILD.rst>`_ or download the prebuilt version.
 

@@ -1,11 +1,11 @@
+..
+   SPDX-FileCopyrightText: 2026 ale5000 <https://github.com/ale5000-git>
+   SPDX-License-Identifier: CC-BY-SA-4.0
+   SPDX-FileType: DOCUMENTATION
+
 ##################
 Google sync add-on
 ##################
-
-..
-   SPDX-FileCopyrightText: 2026 ale5000
-   SPDX-License-Identifier: CC-BY-SA-4.0
-   SPDX-FileType: DOCUMENTATION
 
 Welcome to the documentation for **Google sync add-on** |release|. 🔄
 

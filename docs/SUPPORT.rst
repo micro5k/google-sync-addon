@@ -1,11 +1,11 @@
+..
+   SPDX-FileCopyrightText: 2016 ale5000 <https://github.com/ale5000-git>
+   SPDX-License-Identifier: CC-BY-SA-4.0
+   SPDX-FileType: DOCUMENTATION
+
 #######
 Support
 #######
-
-..
-   SPDX-FileCopyrightText: 2016 ale5000
-   SPDX-License-Identifier: CC-BY-SA-4.0
-   SPDX-FileType: DOCUMENTATION
 
 The most efficient way to receive support is to open an issue_ on GitHub or post
 in the `official support thread`_ on the XDA forum.
