@@ -9,9 +9,9 @@ Google sync add-on
 
 Welcome to the documentation for **Google sync add-on** |release|. 🔄
 
-`Google sync add-on <https://github.com/micro5k/google-sync-addon>`_ is a
-companion flashable zip created by *ale5000* that brings back seamless data
-synchronization on Android devices running **microG**.
+`Google sync add-on <repository_>`__ is a companion flashable zip created by
+*ale5000* that brings back seamless data synchronization on Android devices
+running **microG**.
 
 |  No complex manual configurations required — the add-on bridges the gap for
    you — just a compatible recovery and about five minutes of your time.
@@ -22,6 +22,12 @@ synchronization on Android devices running **microG**.
 **What it does:** 🔧 It re-introduces the necessary sync adapters required to
 get your Calendars, Contacts, and other essential data syncing flawlessly with
 your microG setup. Your cloud data stays connected.
+
+**License:** 📜 Free as in freedom — and free for commercial bundling too.
+The core installer files are licensed under **GPLv3+** (with an Archive
+Packaging Exception), most documentation is under **CC BY-SA 4.0**, and bundled
+components keep their original licenses; full legal details live in our
+`repository <https://github.com/micro5k/google-sync-addon>`_.
 
 .. toctree::
    :maxdepth: 2
