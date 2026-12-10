@@ -1,0 +1,20 @@
+# SPDX-FileCopyrightText: NONE
+# SPDX-License-Identifier: CC0-1.0
+
+[project]
+name = "google-sync-addon-docs"
+requires-python = ">=2.7"
+dynamic = [ "version" ]
+
+[project.optional-dependencies]
+docs = [
+  "sphinx>=1.8",
+  "sphinx-rtd-theme",
+  "myst-parser"
+]
+
+[tool.docstrfmt]
+center-section-titles = false
+indent-width = 3
+line-length = 80
+section-adornments = '''*|=-^"'~+.`_:'''
