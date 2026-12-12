@@ -8,27 +8,40 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+    open-pull-requests-limit: 2
     commit-message:
       prefix: "build"
       include: "scope"
-    open-pull-requests-limit: 2
 
   - package-ecosystem: "gradle"
     directory: "/"
     schedule:
       interval: "daily"
+    ignore:
+      - dependency-name: "gradle-wrapper"
+    open-pull-requests-limit: 1
     commit-message:
       prefix: "build"
       include: "scope"
-    open-pull-requests-limit: 2
-    ignore:
-      - dependency-name: "gradle-wrapper"
+
+  #- package-ecosystem: "pip"
+  #  directory: "/docs"
+  #  schedule:
+  #    interval: "daily"
+  #  open-pull-requests-limit: 1
+  #  groups:
+  #    docs-dependencies:
+  #      patterns:
+  #        - "*"
+  #  commit-message:
+  #    prefix: "build"
+  #    include: "scope"
 
   - package-ecosystem: "bundler"
     directory: "/"
     schedule:
       interval: "daily"
+    open-pull-requests-limit: 1
     commit-message:
       prefix: "build"
       include: "scope"
-    open-pull-requests-limit: 2
