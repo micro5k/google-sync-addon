@@ -92,9 +92,9 @@ never enough.
    :alt: Code lint: CI status
    :target: https://github.com/micro5k/google-sync-addon/actions/workflows/code-lint.yml
 
-.. image:: https://github.com/micro5k/google-sync-addon/actions/workflows/auto-nightly.yml/badge.svg
+.. image:: https://github.com/micro5k/google-sync-addon/actions/workflows/auto-nightly-run.yml/badge.svg
    :alt: Nightly build: CI status
-   :target: https://github.com/micro5k/google-sync-addon/actions/workflows/auto-nightly.yml
+   :target: https://github.com/micro5k/google-sync-addon/actions/workflows/auto-nightly-run.yml
 
 .. image:: https://sonarcloud.io/api/project_badges/measure?project=micro5k_google-sync-addon&metric=reliability_rating
    :alt: SonarQube: reliability rating
