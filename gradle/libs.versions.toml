@@ -1,0 +1,17 @@
+# SPDX-FileCopyrightText: NONE
+# SPDX-License-Identifier: CC0-1.0
+
+[versions]
+# Gradle (https://gradle.org/release-checksums/)
+gradle-version = "8.13"
+gradle-sha256 = "20f1b1176237254a6fc204d8434196fa11a4cfb387567519c61556e8710aed78"
+
+# Dependencies / plugins
+license-report = "0.15.0"
+spotbugs = "4.7.6"
+
+[libraries]
+
+[plugins]
+#license-report = { id = "com.github.hierynomus.license-report", version.ref = "license-report" }
+#spotbugs = { id = "com.github.spotbugs", version.ref = "spotbugs" }

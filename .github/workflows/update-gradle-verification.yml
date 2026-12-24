@@ -1,5 +1,5 @@
 ---
-# SPDX-FileCopyrightText: NONE
+# SPDX-FileCopyrightText: 2026 ale5000
 # SPDX-License-Identifier: CC0-1.0
 
 name: "Gradle verification"
@@ -8,7 +8,8 @@ on:
   pull_request:
     types: [opened, synchronize, reopened]
     paths:
-      - "dependencies.gradle"
+      - "gradle/libs.versions.toml"
+      - "settings.gradle"
 
 jobs:
   update-metadata:
