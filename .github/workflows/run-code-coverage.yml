@@ -37,6 +37,7 @@ jobs:
         uses: actions/setup-java@v6
         with:
           java-version-file: ".tool-versions"
+          verify-signature: true
       - name: "Setup Ruby"
         uses: ruby/setup-ruby@v1
         timeout-minutes: 10

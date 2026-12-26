@@ -23,17 +23,18 @@ running **microG**.
 get your Calendars, Contacts, and other essential data syncing flawlessly with
 your microG setup. Your cloud data stays connected.
 
-**License:** 📜 Free as in freedom — and free for commercial bundling too.
-The core installer files are licensed under **GPLv3+** (with an Archive
-Packaging Exception), most documentation is under **CC BY-SA 4.0**, and bundled
-components keep their original licenses; full legal details live in our
-`repository <https://github.com/micro5k/google-sync-addon>`_.
+**License:** 📜 Free as in freedom — and free for commercial bundling too. The
+core installer files are licensed under **GPLv3+** (with an Archive Packaging
+Exception), most documentation is under **CC BY-SA 4.0**, and bundled components
+keep their original licenses; full legal details live in our `repository
+<https://github.com/micro5k/google-sync-addon>`_.
 
 .. toctree::
    :maxdepth: 2
    :caption: User documentation
 
    INSTRUCTIONS
+   KNOWN-ISSUES
    SUPPORT
    SECURITY
    CHANGELOG

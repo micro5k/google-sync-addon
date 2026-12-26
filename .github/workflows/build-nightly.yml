@@ -47,6 +47,7 @@ jobs:
         uses: actions/setup-java@v6
         with:
           java-version-file: ".tool-versions"
+          verify-signature: true
       - name: "Use build cache"
         uses: actions/cache@v6
         timeout-minutes: 5

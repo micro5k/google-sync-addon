@@ -3,9 +3,9 @@
    SPDX-License-Identifier: CC-BY-SA-4.0
    SPDX-FileType: DOCUMENTATION
 
-#############
+*************
 Documentation
-#############
+*************
 
 .. note::
 
@@ -14,7 +14,6 @@ Documentation
 
 📖 **Read the full, formatted documentation online:** `Google sync add-on
 documentation <https://google-sync-addon.readthedocs.io/>`_
-
 
 Why read it on Read the Docs?
 =============================

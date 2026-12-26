@@ -1,11 +1,11 @@
 ..
-   SPDX-FileCopyrightText: 2016 ale5000 <https://github.com/ale5000-git>
+   SPDX-FileCopyrightText: 2018 ale5000 <https://github.com/ale5000-git>
    SPDX-License-Identifier: CC-BY-SA-4.0
    SPDX-FileType: DOCUMENTATION
 
-############
+************
 Instructions
-############
+************
 
 You can `build it yourself <./BUILD.rst>`_ or download the prebuilt version.
 
@@ -13,7 +13,6 @@ You can `build it yourself <./BUILD.rst>`_ or download the prebuilt version.
    :local:
    :depth: 2
    :backlinks: none
-
 
 Prerequisites
 =============
@@ -38,7 +37,6 @@ The following custom recoveries are supported:
 -  `PhilZ Touch Recovery
    <https://xdaforums.com/t/2015-10-09-cwm-6-0-5-1-philz-touch-6-59-0-libtouch_gui-1-42.2201860/>`_
 -  `Omni Recovery <https://github.com/omnirom/android_bootable_recovery>`_
-
 
 .. _download:
 
@@ -67,7 +65,6 @@ integrity of the downloaded file, run:
 An ``OK`` result confirms the file is intact and unmodified. The expected
 SHA-256 hash is also listed in the release notes for quick manual comparison.
 
-
 Configure
 =========
 
@@ -79,8 +76,8 @@ All available options and their accepted values are listed in the
 it in any spreadsheet app or text editor to see everything that can be tuned.
 *(There are more knobs than you'd expect. We're not sorry.)*
 
-For example, to activate the key recognition test mode — useful when the
-volume keys are not being detected correctly during live setup:
+For example, to activate the key recognition test mode — useful when the volume
+keys are not being detected correctly during live setup:
 
 .. code:: sh
 
@@ -103,7 +100,6 @@ for custom input mappings.
    has booted into the state from which you will flash, and flash
    **immediately** afterwards without rebooting.
 
-
 Installation
 ============
 
@@ -114,26 +110,19 @@ Via custom recovery
 -------------------
 
 #. Transfer the flashable zip to your device's internal storage or microSD card.
-
 #. Reboot into recovery (hold **Power + Volume Down** — exact key combination
    depends on your device).
-
 #. In TWRP, tap **Install**, navigate to the zip file and select it.
-
 #. Swipe to confirm the flash.
-
 #. Follow the on-screen prompts for the live setup (e.g., choose which optional
    apps to install).
-
 #. Once the flashing is complete, tap **Reboot** → **System**.
 
 Via ADB sideload
 ----------------
 
 #. Reboot into recovery.
-
 #. In TWRP, tap **Advanced** → **ADB Sideload**, then swipe to start.
-
 #. On your PC, run:
 
    .. code:: sh
@@ -142,7 +131,6 @@ Via ADB sideload
 
 #. Follow the on-screen prompts for the live setup (e.g., choose which optional
    apps to install).
-
 #. Once the flashing is complete, reboot the device.
 
 Via ``zip-install.sh`` (ADB or terminal, root required, no recovery needed)
@@ -153,12 +141,9 @@ This method installs the zip from a running Android system using
 
 #. Connect your device via USB with USB debugging enabled *(ADB only — skip if
    using a terminal app on the device)*.
-
 #. Open a shell: run ``adb shell`` on the PC or open a **terminal app** directly
    on the device.
-
 #. Transfer the flashable zip to your device's internal storage or microSD card.
-
 #. Run:
 
    .. code:: sh
@@ -172,15 +157,12 @@ This method installs the zip from a running Android system using
 
 #. Follow the on-screen prompts for the live setup (e.g., choose which optional
    apps to install).
-
 #. Once the flashing is complete, reboot the device.
-
 
 Uninstallation
 ==============
 
 To uninstall re-flash the zip, enable live setup and select **Uninstall**.
-
 
 Troubleshooting
 ===============
@@ -201,6 +183,8 @@ Installation fails or device does not boot
    **Remember:** ``setprop`` values are lost on reboot — see the Configure_
    section.
 
+#. Review the `Known issues <./KNOWN-ISSUES.rst>`_ page before reporting a new
+   bug.
 #. If the issue is not listed, open an issue on GitHub with as much detail as
    possible — see `Support <./SUPPORT.rst>`_ for what information to include.
 

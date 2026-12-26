@@ -33,6 +33,7 @@ jobs:
         uses: actions/setup-java@v6.3.0
         with:
           java-version-file: ".tool-versions"
+          verify-signature: true
       - name: "Use Gradle wrapper cache"
         uses: actions/cache/restore@v6.1.0
         timeout-minutes: 10
