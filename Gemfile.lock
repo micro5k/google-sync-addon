@@ -3,7 +3,7 @@ GEM
   specs:
     bashcov (4.0.3)
       simplecov (~> 1.1)
-    rexml (3.5.2)
+    rexml (3.5.3)
     simplecov (1.3.3)
     simplecov-cobertura (4.0.0)
       rexml
@@ -24,7 +24,7 @@ DEPENDENCIES
 CHECKSUMS
   bashcov (4.0.3) sha256=beea63c03617a4ca800e39bd81ca029ec1eb178e9da6d4920bd5130dff5c49b9
   bundler (4.1.4) sha256=06422046a19bb67b046795d744a662f01d03a7c5e8ef44afbc3431f31c8dee2f
-  rexml (3.5.2) sha256=29fd9a1f0562a45eb9c4244d814731bac8371e587d22bf4a10ba472222640d0a
+  rexml (3.5.3) sha256=ba00c7031849b0b8a9f5d950da713c806fef2aee7e74e8f44f1320d9b261d510
   simplecov (1.3.3) sha256=a24750402d426b580bcc84f65058b2e290bbc230b90122dbadc685af81a3a427
   simplecov-cobertura (4.0.0) sha256=e4fb3159b1ecea545b44f5452a8611305323e78ad23eae8aed35924d072e01ea
 
